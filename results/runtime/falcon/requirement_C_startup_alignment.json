@@ -1,0 +1,58 @@
+{
+  "requirement": "C",
+  "engine": "vLLM 0.34.0",
+  "model": "tiiuae/Falcon-H1-0.5B-Base",
+  "startup_runs": [
+    {
+      "log": "server.log",
+      "resolved_group_block_sizes": [
+        832,
+        832
+      ],
+      "logged_scheduler_block_size": 832,
+      "computed_lcm": 832,
+      "passed": true
+    },
+    {
+      "log": "server_comparison.log",
+      "resolved_group_block_sizes": [
+        832,
+        832
+      ],
+      "logged_scheduler_block_size": 832,
+      "computed_lcm": 832,
+      "passed": true
+    },
+    {
+      "log": "server_gpu_copy_trace.log",
+      "resolved_group_block_sizes": [
+        832,
+        832
+      ],
+      "logged_scheduler_block_size": 832,
+      "computed_lcm": 832,
+      "passed": true
+    },
+    {
+      "log": "server_traced.log",
+      "resolved_group_block_sizes": [
+        832,
+        832
+      ],
+      "logged_scheduler_block_size": 832,
+      "computed_lcm": 832,
+      "passed": true
+    }
+  ],
+  "source_calculation": "scheduler_block_size = math.lcm(*group_block_sizes)",
+  "observed_group_sizes": [
+    832,
+    832
+  ],
+  "observed_scheduler_block_size": 832,
+  "checkpoint_retention_evidence": "requirement_E_final_evidence.json",
+  "limitations": [
+    "Resolved cache-group block sizes are not necessarily identical to hash-block granularity.",
+    "Startup alignment alone does not establish the number of physical recurrent-state copies."
+  ]
+}

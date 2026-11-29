@@ -1,0 +1,262 @@
+[
+  {
+    "target_tokens": 512,
+    "actual_prompt_tokens": 512,
+    "elapsed_seconds": 0.4131131419999292,
+    "completion_tokens": 128,
+    "baseline_gpu_mib": 25233,
+    "peak_sampled_gpu_mib": 25233,
+    "peak_sampled_kv_usage_perc": 0.0012911555842478606,
+    "samples": [
+      {
+        "time": 1795978610.3665168,
+        "kv_cache_usage_perc": 0.0,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978610.4506516,
+        "kv_cache_usage_perc": 0.0012911555842478606,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978610.5311673,
+        "kv_cache_usage_perc": 0.0012911555842478606,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978610.609461,
+        "kv_cache_usage_perc": 0.0012911555842478606,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978610.6864858,
+        "kv_cache_usage_perc": 0.0012911555842478606,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978610.7639725,
+        "kv_cache_usage_perc": 0.0012911555842478606,
+        "gpu_used_mib": 25233
+      }
+    ],
+    "metric_deltas": {
+      "prefix_cache_queries_total": 512.0,
+      "prefix_cache_hits_total": 0.0,
+      "prompt_tokens_total": 512.0,
+      "prompt_tokens_cached_total": 0.0,
+      "num_preemptions_total": 0.0
+    },
+    "error": null
+  },
+  {
+    "target_tokens": 1024,
+    "actual_prompt_tokens": 1024,
+    "elapsed_seconds": 0.4310905219999768,
+    "completion_tokens": 128,
+    "baseline_gpu_mib": 25233,
+    "peak_sampled_gpu_mib": 25233,
+    "peak_sampled_kv_usage_perc": 0.001936733376371902,
+    "samples": [
+      {
+        "time": 1795978610.893703,
+        "kv_cache_usage_perc": 0.0,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978610.975526,
+        "kv_cache_usage_perc": 0.001936733376371902,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978611.0547893,
+        "kv_cache_usage_perc": 0.001936733376371902,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978611.133533,
+        "kv_cache_usage_perc": 0.001936733376371902,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978611.2138038,
+        "kv_cache_usage_perc": 0.001936733376371902,
+        "gpu_used_mib": 25233
+      },
+      {
+        "time": 1795978611.2912045,
+        "kv_cache_usage_perc": 0.001936733376371902,
+        "gpu_used_mib": 25233
+      }
+    ],
+    "metric_deltas": {
+      "prefix_cache_queries_total": 1024.0,
+      "prefix_cache_hits_total": 0.0,
+      "prompt_tokens_total": 1024.0,
+      "prompt_tokens_cached_total": 0.0,
+      "num_preemptions_total": 0.0
+    },
+    "error": null
+  },
+  {
+    "target_tokens": 2048,
+    "actual_prompt_tokens": 2048,
+    "elapsed_seconds": 0.4346805730001506,
+    "completion_tokens": 128,
+    "baseline_gpu_mib": 25233,
+    "peak_sampled_gpu_mib": 25253,
+    "peak_sampled_kv_usage_perc": 0.002582311168495832,
+    "samples": [
+      {
+        "time": 1795978611.4249241,
+        "kv_cache_usage_perc": 0.0,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978611.5086858,
+        "kv_cache_usage_perc": 0.002582311168495832,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978611.5886664,
+        "kv_cache_usage_perc": 0.002582311168495832,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978611.6685405,
+        "kv_cache_usage_perc": 0.002582311168495832,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978611.7507389,
+        "kv_cache_usage_perc": 0.002582311168495832,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978611.8347473,
+        "kv_cache_usage_perc": 0.002582311168495832,
+        "gpu_used_mib": 25253
+      }
+    ],
+    "metric_deltas": {
+      "prefix_cache_queries_total": 2048.0,
+      "prefix_cache_hits_total": 0.0,
+      "prompt_tokens_total": 2048.0,
+      "prompt_tokens_cached_total": 0.0,
+      "num_preemptions_total": 0.0
+    },
+    "error": null
+  },
+  {
+    "target_tokens": 4096,
+    "actual_prompt_tokens": 4096,
+    "elapsed_seconds": 0.5474896489999992,
+    "completion_tokens": 128,
+    "baseline_gpu_mib": 25253,
+    "peak_sampled_gpu_mib": 25253,
+    "peak_sampled_kv_usage_perc": 0.004519044544867623,
+    "samples": [
+      {
+        "time": 1795978611.9741237,
+        "kv_cache_usage_perc": 0.0,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.0540013,
+        "kv_cache_usage_perc": 0.0,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.1331928,
+        "kv_cache_usage_perc": 0.003873466752743693,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.2123287,
+        "kv_cache_usage_perc": 0.003873466752743693,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.295259,
+        "kv_cache_usage_perc": 0.003873466752743693,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.373308,
+        "kv_cache_usage_perc": 0.004519044544867623,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.452549,
+        "kv_cache_usage_perc": 0.004519044544867623,
+        "gpu_used_mib": 25253
+      }
+    ],
+    "metric_deltas": {
+      "prefix_cache_queries_total": 4096.0,
+      "prefix_cache_hits_total": 0.0,
+      "prompt_tokens_total": 4096.0,
+      "prompt_tokens_cached_total": 0.0,
+      "num_preemptions_total": 0.0
+    },
+    "error": null
+  },
+  {
+    "target_tokens": 6144,
+    "actual_prompt_tokens": 6144,
+    "elapsed_seconds": 0.6063774949998333,
+    "completion_tokens": 128,
+    "baseline_gpu_mib": 25253,
+    "peak_sampled_gpu_mib": 25253,
+    "peak_sampled_kv_usage_perc": 0.005810200129115595,
+    "samples": [
+      {
+        "time": 1795978612.6246383,
+        "kv_cache_usage_perc": 0.0,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.7018602,
+        "kv_cache_usage_perc": 0.0,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.782622,
+        "kv_cache_usage_perc": 0.003873466752743693,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.8622842,
+        "kv_cache_usage_perc": 0.005810200129115595,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978612.941535,
+        "kv_cache_usage_perc": 0.005810200129115595,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978613.018899,
+        "kv_cache_usage_perc": 0.005810200129115595,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978613.0968888,
+        "kv_cache_usage_perc": 0.005810200129115595,
+        "gpu_used_mib": 25253
+      },
+      {
+        "time": 1795978613.1751845,
+        "kv_cache_usage_perc": 0.005810200129115595,
+        "gpu_used_mib": 25253
+      }
+    ],
+    "metric_deltas": {
+      "prefix_cache_queries_total": 6144.0,
+      "prefix_cache_hits_total": 0.0,
+      "prompt_tokens_total": 6144.0,
+      "prompt_tokens_cached_total": 0.0,
+      "num_preemptions_total": 0.0
+    },
+    "error": null
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "experiment": "falcon_decode_boundary_832",
+  "model": "falcon-h1",
+  "requested_prompt_tokens": 800,
+  "requested_decode_tokens": 128,
+  "actual_usage": {
+    "prompt_tokens": 800,
+    "total_tokens": 928,
+    "completion_tokens": 128,
+    "completion_tokens_details": null
+  },
+  "elapsed_seconds": 0.422852961999979,
+  "crosses_boundary_832": true,
+  "metrics_before": {
+    "vllm:prefix_cache_queries_total": 26544.0,
+    "vllm:prefix_cache_hits_total": 4992.0,
+    "vllm:prompt_tokens_total": 26544.0,
+    "vllm:prompt_tokens_cached_total": 4992.0
+  },
+  "metrics_after": {
+    "vllm:prefix_cache_queries_total": 27344.0,
+    "vllm:prefix_cache_hits_total": 4992.0,
+    "vllm:prompt_tokens_total": 27344.0,
+    "vllm:prompt_tokens_cached_total": 4992.0
+  },
+  "metrics_delta": {
+    "vllm:prefix_cache_queries_total": 800.0,
+    "vllm:prefix_cache_hits_total": 0.0,
+    "vllm:prompt_tokens_total": 800.0,
+    "vllm:prompt_tokens_cached_total": 0.0
+  }
+}

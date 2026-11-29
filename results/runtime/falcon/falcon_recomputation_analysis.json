@@ -1,0 +1,56 @@
+[
+  {
+    "target": 256,
+    "shared_tokens": 256,
+    "prompt_tokens": 260,
+    "cached_tokens": 0,
+    "shared_tokens_recomputed": 256,
+    "new_suffix_tokens": 4,
+    "total_uncached_tokens": 260
+  },
+  {
+    "target": 512,
+    "shared_tokens": 512,
+    "prompt_tokens": 516,
+    "cached_tokens": 0,
+    "shared_tokens_recomputed": 512,
+    "new_suffix_tokens": 4,
+    "total_uncached_tokens": 516
+  },
+  {
+    "target": 832,
+    "shared_tokens": 832,
+    "prompt_tokens": 836,
+    "cached_tokens": 832,
+    "shared_tokens_recomputed": 0,
+    "new_suffix_tokens": 4,
+    "total_uncached_tokens": 4
+  },
+  {
+    "target": 1024,
+    "shared_tokens": 1024,
+    "prompt_tokens": 1028,
+    "cached_tokens": 832,
+    "shared_tokens_recomputed": 192,
+    "new_suffix_tokens": 4,
+    "total_uncached_tokens": 196
+  },
+  {
+    "target": 1664,
+    "shared_tokens": 1664,
+    "prompt_tokens": 1668,
+    "cached_tokens": 1664,
+    "shared_tokens_recomputed": 0,
+    "new_suffix_tokens": 4,
+    "total_uncached_tokens": 4
+  },
+  {
+    "target": 2048,
+    "shared_tokens": 2048,
+    "prompt_tokens": 2052,
+    "cached_tokens": 1664,
+    "shared_tokens_recomputed": 384,
+    "new_suffix_tokens": 4,
+    "total_uncached_tokens": 388
+  }
+]

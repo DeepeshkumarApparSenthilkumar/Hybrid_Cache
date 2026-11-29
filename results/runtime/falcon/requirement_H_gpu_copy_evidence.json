@@ -1,0 +1,27 @@
+{
+  "requirement": "H",
+  "engine": "vLLM 0.34.0",
+  "model": "tiiuae/Falcon-H1-0.5B-Base",
+  "alignment_boundary_tokens": 832,
+  "control": {
+    "prompt_tokens": 600,
+    "completion_tokens": 128,
+    "total_tokens": 728,
+    "trace_lines": 0
+  },
+  "boundary_crossing": {
+    "prompt_tokens": 800,
+    "completion_tokens": 128,
+    "total_tokens": 928,
+    "trace_lines_per_run": 256,
+    "operand_0_value_0_count": 128,
+    "operand_1_value_1_count": 128
+  },
+  "interpretation": "Instrumented GPU pre-copy kernel emitted traces when execution crossed the 832-token boundary.",
+  "limitations": [
+    "Trace lines are instrumentation observations, not counts of unique physical copy operations.",
+    "The accumulated raw log includes more than one run.",
+    "Bytes transferred were not measured.",
+    "Postprocessing-copy behavior was not independently traced."
+  ]
+}

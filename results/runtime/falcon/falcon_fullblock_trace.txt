@@ -1,0 +1,4 @@
+[HC_TRACE] CHECKPOINT_SELECTED request=cmpl-8c550f1bb3d9889c-0-9a49bce6 position=1664 block_idx=1
+[HC_TRACE] FULL_BLOCK_BEFORE request=cmpl-8c550f1bb3d9889c-0-9a49bce6 start=0 end=2 block_size=832 retention=0 boundaries=[1672] mask=[False, True]
+[HC_TRACE] FULL_BLOCK_AFTER request=cmpl-8c550f1bb3d9889c-0-9a49bce6 boundary=832 block_id=0 is_null=True registered=False hash_tokens=None
+[HC_TRACE] FULL_BLOCK_AFTER request=cmpl-8c550f1bb3d9889c-0-9a49bce6 boundary=1664 block_id=4 is_null=False registered=True hash_tokens=1664

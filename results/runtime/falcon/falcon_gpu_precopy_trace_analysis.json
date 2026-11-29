@@ -1,0 +1,17 @@
+{
+  "experiment": "falcon_gpu_precopy_trace_analysis",
+  "total_markers": 256,
+  "unique_patterns": 2,
+  "operand_distribution": [
+    {
+      "operand": 0,
+      "value": 0,
+      "count": 128
+    },
+    {
+      "operand": 1,
+      "value": 1,
+      "count": 128
+    }
+  ]
+}

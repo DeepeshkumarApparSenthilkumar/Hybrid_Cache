@@ -1,0 +1,1 @@
+/workspace/.venvs/hybrid-cache/bin/python /workspace/.venvs/hybrid-cache/bin/vllm serve tiiuae/Falcon-H1-0.5B-Base --served-model-name falcon-h1 --host 127.0.0.1 --port 8000 --max-model-len 8192 --gpu-memory-utilization 0.55 --enable-prefix-caching

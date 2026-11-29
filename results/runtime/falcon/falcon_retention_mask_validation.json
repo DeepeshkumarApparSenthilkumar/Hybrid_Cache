@@ -1,0 +1,61 @@
+[
+  {
+    "case": "A_original",
+    "reachable_boundaries": [
+      1672
+    ],
+    "expected_mask": [
+      false,
+      true
+    ],
+    "actual_mask": [
+      false,
+      true
+    ],
+    "passed": true
+  },
+  {
+    "case": "B_two_boundaries",
+    "reachable_boundaries": [
+      832,
+      1672
+    ],
+    "expected_mask": [
+      true,
+      true
+    ],
+    "actual_mask": [
+      true,
+      true
+    ],
+    "passed": true
+  },
+  {
+    "case": "C_first_boundary",
+    "reachable_boundaries": [
+      832
+    ],
+    "expected_mask": [
+      true,
+      false
+    ],
+    "actual_mask": [
+      true,
+      false
+    ],
+    "passed": true
+  },
+  {
+    "case": "no_boundary",
+    "reachable_boundaries": [],
+    "expected_mask": [
+      false,
+      false
+    ],
+    "actual_mask": [
+      false,
+      false
+    ],
+    "passed": true
+  }
+]

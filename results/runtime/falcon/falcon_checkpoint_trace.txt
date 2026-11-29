@@ -1,0 +1,1 @@
+[HC_TRACE] CHECKPOINT_SELECTED request=cmpl-94148831636c7f19-0-bf476906 position=1664 block_idx=1

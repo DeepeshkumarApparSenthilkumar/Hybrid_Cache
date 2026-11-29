@@ -1,0 +1,80 @@
+{
+  "requirement": "D",
+  "engine": "vLLM 0.34.0",
+  "full_attention_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "hybrid_model": "tiiuae/Falcon-H1-0.5B-Base",
+  "measurements": [
+    {
+      "target_prefix_tokens": 256,
+      "qwen_recorded_shared_tokens": 256,
+      "falcon_recorded_shared_tokens": 256,
+      "qwen_cached_tokens": 256,
+      "falcon_cached_tokens": 0,
+      "qwen_cached_pct_of_target": 100.0,
+      "falcon_cached_pct_of_target": 0.0,
+      "qwen_hits_minus_recorded_shared": 0,
+      "falcon_hits_minus_recorded_shared": -256
+    },
+    {
+      "target_prefix_tokens": 512,
+      "qwen_recorded_shared_tokens": 512,
+      "falcon_recorded_shared_tokens": 512,
+      "qwen_cached_tokens": 512,
+      "falcon_cached_tokens": 0,
+      "qwen_cached_pct_of_target": 100.0,
+      "falcon_cached_pct_of_target": 0.0,
+      "qwen_hits_minus_recorded_shared": 0,
+      "falcon_hits_minus_recorded_shared": -512
+    },
+    {
+      "target_prefix_tokens": 832,
+      "qwen_recorded_shared_tokens": 831,
+      "falcon_recorded_shared_tokens": 832,
+      "qwen_cached_tokens": 832,
+      "falcon_cached_tokens": 832,
+      "qwen_cached_pct_of_target": 100.0,
+      "falcon_cached_pct_of_target": 100.0,
+      "qwen_hits_minus_recorded_shared": 1,
+      "falcon_hits_minus_recorded_shared": 0
+    },
+    {
+      "target_prefix_tokens": 1024,
+      "qwen_recorded_shared_tokens": 1024,
+      "falcon_recorded_shared_tokens": 1024,
+      "qwen_cached_tokens": 1024,
+      "falcon_cached_tokens": 832,
+      "qwen_cached_pct_of_target": 100.0,
+      "falcon_cached_pct_of_target": 81.25,
+      "qwen_hits_minus_recorded_shared": 0,
+      "falcon_hits_minus_recorded_shared": -192
+    },
+    {
+      "target_prefix_tokens": 1664,
+      "qwen_recorded_shared_tokens": 1663,
+      "falcon_recorded_shared_tokens": 1664,
+      "qwen_cached_tokens": 1664,
+      "falcon_cached_tokens": 1664,
+      "qwen_cached_pct_of_target": 100.0,
+      "falcon_cached_pct_of_target": 100.0,
+      "qwen_hits_minus_recorded_shared": 1,
+      "falcon_hits_minus_recorded_shared": 0
+    },
+    {
+      "target_prefix_tokens": 2048,
+      "qwen_recorded_shared_tokens": 2048,
+      "falcon_recorded_shared_tokens": 2048,
+      "qwen_cached_tokens": 2048,
+      "falcon_cached_tokens": 1664,
+      "qwen_cached_pct_of_target": 100.0,
+      "falcon_cached_pct_of_target": 81.25,
+      "qwen_hits_minus_recorded_shared": 0,
+      "falcon_hits_minus_recorded_shared": -384
+    }
+  ],
+  "limitations": [
+    "Qwen and Falcon used different prompt-construction methods.",
+    "At targets 832 and 1664, Qwen's recorded shared-prefix length is one token below its measured cache hits.",
+    "Percentages are normalized to target prefix length, not independently verified identical token sequences.",
+    "Do not interpret cross-model elapsed times as a controlled throughput or latency comparison."
+  ]
+}

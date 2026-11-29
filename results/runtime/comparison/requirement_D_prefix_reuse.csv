@@ -1,0 +1,7 @@
+target_prefix_tokens,qwen_recorded_shared_tokens,falcon_recorded_shared_tokens,qwen_cached_tokens,falcon_cached_tokens,qwen_cached_pct_of_target,falcon_cached_pct_of_target,qwen_hits_minus_recorded_shared,falcon_hits_minus_recorded_shared
+256,256,256,256,0,100.0,0.0,0,-256
+512,512,512,512,0,100.0,0.0,0,-512
+832,831,832,832,832,100.0,100.0,1,0
+1024,1024,1024,1024,832,100.0,81.25,0,-192
+1664,1663,1664,1664,1664,100.0,100.0,1,0
+2048,2048,2048,2048,1664,100.0,81.25,0,-384
