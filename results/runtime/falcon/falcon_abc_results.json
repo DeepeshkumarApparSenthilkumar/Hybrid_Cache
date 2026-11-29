@@ -1,0 +1,50 @@
+[
+  {
+    "request": "A",
+    "prompt_tokens": 1673,
+    "elapsed_seconds": 0.06160842799999955,
+    "metrics_delta": {
+      "prefix_cache_queries_total": 1673.0,
+      "prefix_cache_hits_total": 0.0,
+      "prompt_tokens_cached_total": 0.0
+    },
+    "usage": {
+      "prompt_tokens": 1673,
+      "total_tokens": 1674,
+      "completion_tokens": 1,
+      "completion_tokens_details": null
+    }
+  },
+  {
+    "request": "B",
+    "prompt_tokens": 1673,
+    "elapsed_seconds": 0.044914606000020285,
+    "metrics_delta": {
+      "prefix_cache_queries_total": 1673.0,
+      "prefix_cache_hits_total": 1664.0,
+      "prompt_tokens_cached_total": 1664.0
+    },
+    "usage": {
+      "prompt_tokens": 1673,
+      "total_tokens": 1674,
+      "completion_tokens": 1,
+      "completion_tokens_details": null
+    }
+  },
+  {
+    "request": "C",
+    "prompt_tokens": 1673,
+    "elapsed_seconds": 0.04376360000014756,
+    "metrics_delta": {
+      "prefix_cache_queries_total": 1673.0,
+      "prefix_cache_hits_total": 1664.0,
+      "prompt_tokens_cached_total": 1664.0
+    },
+    "usage": {
+      "prompt_tokens": 1673,
+      "total_tokens": 1674,
+      "completion_tokens": 1,
+      "completion_tokens_details": null
+    }
+  }
+]

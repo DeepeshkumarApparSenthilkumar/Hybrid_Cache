@@ -1,0 +1,101 @@
+{
+  "requirement": "E",
+  "model": "tiiuae/Falcon-H1-0.5B-Base",
+  "block_size_tokens": 832,
+  "retention_interval": 0,
+  "runtime_abc": [
+    {
+      "request": "A",
+      "prompt_tokens": 1673,
+      "cached_tokens": 0,
+      "uncached_prompt_tokens": 1673
+    },
+    {
+      "request": "B",
+      "prompt_tokens": 1673,
+      "cached_tokens": 1664,
+      "uncached_prompt_tokens": 9
+    },
+    {
+      "request": "C",
+      "prompt_tokens": 1673,
+      "cached_tokens": 1664,
+      "uncached_prompt_tokens": 9
+    }
+  ],
+  "runtime_trace": {
+    "selected_checkpoint": 1664,
+    "boundary_832_registered": false,
+    "boundary_1664_registered": true,
+    "observed_retention_mask": [
+      false,
+      true
+    ]
+  },
+  "source_level_mask_tests": [
+    {
+      "case": "A_original",
+      "reachable_boundaries": [
+        1672
+      ],
+      "expected_mask": [
+        false,
+        true
+      ],
+      "actual_mask": [
+        false,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "B_two_boundaries",
+      "reachable_boundaries": [
+        832,
+        1672
+      ],
+      "expected_mask": [
+        true,
+        true
+      ],
+      "actual_mask": [
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "C_first_boundary",
+      "reachable_boundaries": [
+        832
+      ],
+      "expected_mask": [
+        true,
+        false
+      ],
+      "actual_mask": [
+        true,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "no_boundary",
+      "reachable_boundaries": [],
+      "expected_mask": [
+        false,
+        false
+      ],
+      "actual_mask": [
+        false,
+        false
+      ],
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Mask scenarios B and C are hypothetical source-level tests.",
+    "The original runtime experiment does not independently trace checkpoint registration for requests B and C.",
+    "Checkpoint registration does not directly measure GPU copy bytes."
+  ]
+}

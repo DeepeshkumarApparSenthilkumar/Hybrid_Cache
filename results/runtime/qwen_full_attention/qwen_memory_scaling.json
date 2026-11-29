@@ -1,0 +1,92 @@
+[
+  {
+    "context_tokens": 512,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "completion_tokens_details": null
+    },
+    "elapsed_seconds": 0.3052,
+    "baseline_gpu_mib": 25107,
+    "peak_gpu_mib": 25107,
+    "peak_kv_cache_usage_fraction": 0.0003275788646116551,
+    "peak_kv_cache_usage_percent": 0.032758,
+    "samples_collected": 4,
+    "prefix_queries_delta": 512.0,
+    "prefix_hits_delta": 0.0,
+    "error": null
+  },
+  {
+    "context_tokens": 1024,
+    "usage": {
+      "prompt_tokens": 1024,
+      "total_tokens": 1152,
+      "completion_tokens": 128,
+      "completion_tokens_details": null
+    },
+    "elapsed_seconds": 0.3048,
+    "baseline_gpu_mib": 25107,
+    "peak_gpu_mib": 25147,
+    "peak_kv_cache_usage_fraction": 0.000589641956300957,
+    "peak_kv_cache_usage_percent": 0.058964,
+    "samples_collected": 4,
+    "prefix_queries_delta": 1024.0,
+    "prefix_hits_delta": 0.0,
+    "error": null
+  },
+  {
+    "context_tokens": 2048,
+    "usage": {
+      "prompt_tokens": 2048,
+      "total_tokens": 2176,
+      "completion_tokens": 128,
+      "completion_tokens_details": null
+    },
+    "elapsed_seconds": 0.3069,
+    "baseline_gpu_mib": 25147,
+    "peak_gpu_mib": 25185,
+    "peak_kv_cache_usage_fraction": 0.0011137681396796717,
+    "peak_kv_cache_usage_percent": 0.111377,
+    "samples_collected": 4,
+    "prefix_queries_delta": 2048.0,
+    "prefix_hits_delta": 0.0,
+    "error": null
+  },
+  {
+    "context_tokens": 4096,
+    "usage": {
+      "prompt_tokens": 4096,
+      "total_tokens": 4224,
+      "completion_tokens": 128,
+      "completion_tokens_details": null
+    },
+    "elapsed_seconds": 0.3263,
+    "baseline_gpu_mib": 25185,
+    "peak_gpu_mib": 25185,
+    "peak_kv_cache_usage_fraction": 0.002162020506436879,
+    "peak_kv_cache_usage_percent": 0.216202,
+    "samples_collected": 4,
+    "prefix_queries_delta": 4096.0,
+    "prefix_hits_delta": 0.0,
+    "error": null
+  },
+  {
+    "context_tokens": 6144,
+    "usage": {
+      "prompt_tokens": 6144,
+      "total_tokens": 6272,
+      "completion_tokens": 128,
+      "completion_tokens_details": null
+    },
+    "elapsed_seconds": 0.3526,
+    "baseline_gpu_mib": 25185,
+    "peak_gpu_mib": 25185,
+    "peak_kv_cache_usage_fraction": 0.0032102728731941976,
+    "peak_kv_cache_usage_percent": 0.321027,
+    "samples_collected": 5,
+    "prefix_queries_delta": 6144.0,
+    "prefix_hits_delta": 0.0,
+    "error": null
+  }
+]

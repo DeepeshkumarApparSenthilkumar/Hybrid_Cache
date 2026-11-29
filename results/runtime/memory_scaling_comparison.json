@@ -1,0 +1,52 @@
+[
+  {
+    "context_tokens": 512,
+    "qwen_kv_usage_percent": 0.03275788646116551,
+    "falcon_kv_usage_percent": 0.12911555842478606,
+    "qwen_gpu_peak_mib": 25107,
+    "falcon_gpu_peak_mib": 25233,
+    "qwen_samples": 4,
+    "falcon_samples": 6,
+    "occupancy_basis": "percentage_of_model_specific_cache_capacity"
+  },
+  {
+    "context_tokens": 1024,
+    "qwen_kv_usage_percent": 0.058964195630095695,
+    "falcon_kv_usage_percent": 0.1936733376371902,
+    "qwen_gpu_peak_mib": 25147,
+    "falcon_gpu_peak_mib": 25233,
+    "qwen_samples": 4,
+    "falcon_samples": 6,
+    "occupancy_basis": "percentage_of_model_specific_cache_capacity"
+  },
+  {
+    "context_tokens": 2048,
+    "qwen_kv_usage_percent": 0.11137681396796717,
+    "falcon_kv_usage_percent": 0.2582311168495832,
+    "qwen_gpu_peak_mib": 25185,
+    "falcon_gpu_peak_mib": 25253,
+    "qwen_samples": 4,
+    "falcon_samples": 6,
+    "occupancy_basis": "percentage_of_model_specific_cache_capacity"
+  },
+  {
+    "context_tokens": 4096,
+    "qwen_kv_usage_percent": 0.21620205064368792,
+    "falcon_kv_usage_percent": 0.4519044544867623,
+    "qwen_gpu_peak_mib": 25185,
+    "falcon_gpu_peak_mib": 25253,
+    "qwen_samples": 4,
+    "falcon_samples": 7,
+    "occupancy_basis": "percentage_of_model_specific_cache_capacity"
+  },
+  {
+    "context_tokens": 6144,
+    "qwen_kv_usage_percent": 0.32102728731941976,
+    "falcon_kv_usage_percent": 0.5810200129115595,
+    "qwen_gpu_peak_mib": 25185,
+    "falcon_gpu_peak_mib": 25253,
+    "qwen_samples": 5,
+    "falcon_samples": 8,
+    "occupancy_basis": "percentage_of_model_specific_cache_capacity"
+  }
+]
